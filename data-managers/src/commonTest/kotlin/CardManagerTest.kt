@@ -1,9 +1,9 @@
 import app.cash.turbine.test
 import com.magic.core.database.databaseDiTestModule
 import com.magic.core.network.api.ApiClient
-import com.magic.data.models.local.CardsManager
 import com.magic.data.managers.managersDiModule
 import com.magic.data.models.exceptions.RateLimitException
+import com.magic.data.models.local.CardsManager
 import com.magic.data.models.local.Result
 import io.ktor.client.HttpClient
 import io.ktor.client.engine.mock.MockEngine
