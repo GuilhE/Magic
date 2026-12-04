@@ -9,6 +9,9 @@ kotlin {
     iosSimulatorArm64()
 
     sourceSets {
-        commonMain.dependencies { implementation(libs.kotlinx.serialization) }
+        commonMain.dependencies {
+            implementation(libs.kotlinx.serialization)
+            api(libs.kotlinx.coroutines.core)
+        }
     }
 }

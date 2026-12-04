@@ -1,9 +1,6 @@
-package com.magic.data.managers
+package com.magic.data.models.local
 
 import com.magic.data.models.exceptions.RateLimitException
-import com.magic.data.models.local.Card
-import com.magic.data.models.local.CardSet
-import com.magic.data.models.local.Result
 import kotlin.coroutines.cancellation.CancellationException
 import kotlinx.coroutines.flow.Flow
 

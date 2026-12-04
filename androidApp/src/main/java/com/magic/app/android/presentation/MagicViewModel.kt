@@ -2,7 +2,7 @@ package com.magic.app.android.presentation
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import com.magic.data.managers.CardsManager
+import com.magic.data.models.local.CardsManager
 import com.magic.data.models.local.Card
 import com.magic.data.models.local.CardSet
 import com.magic.data.models.local.CardSetImpl

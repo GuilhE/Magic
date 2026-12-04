@@ -1,7 +1,7 @@
 package com.magic.core.di
 
 import com.magic.core.network.api.ApiClient
-import com.magic.data.managers.CardsManager
+import com.magic.data.models.local.CardsManager
 import kotlin.test.AfterTest
 import kotlin.test.BeforeTest
 import kotlin.test.Test

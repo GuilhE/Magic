@@ -6,7 +6,6 @@ import DomainUseCases
 import FactoryProtocols
 import Foundation
 import MagicDataLayer
-import MagicDataManagers
 
 class CardsManagerFactory: FactoryProtocol {
     typealias T = DomainCardsManagerProtocol

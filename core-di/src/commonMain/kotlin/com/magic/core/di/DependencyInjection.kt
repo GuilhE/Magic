@@ -4,8 +4,8 @@ package com.magic.core.di
 
 import com.magic.core.database.databaseDiModule
 import com.magic.core.network.networkDiModule
-import com.magic.data.managers.CardsManager
 import com.magic.data.managers.managersDiModule
+import com.magic.data.models.local.CardsManager
 import kotlin.experimental.ExperimentalObjCRefinement
 import kotlin.native.HiddenFromObjC
 import org.koin.core.component.KoinComponent
