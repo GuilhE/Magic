@@ -18,10 +18,6 @@ kotlin {
 			moduleName = frameworkName
 			rootPackage = "com.magic.core.di"
 			swiftPackageIntegration {
-				configure(projects.dataManagers) {
-					moduleName = "MagicDataManagers"
-					rootPackage = "com.magic.data.managers"
-				}
 				configure(projects.dataModels) {
 					moduleName = "MagicDataModels"
 					rootPackage = "com.magic.data.models"
@@ -32,7 +28,7 @@ kotlin {
 
     sourceSets {
         commonMain.dependencies {
-			api(projects.dataManagers)
+			implementation(projects.dataManagers)
 			api(projects.dataModels)
 			implementation(projects.coreNetwork)
 			implementation(projects.coreDatabase)

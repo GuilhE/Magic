@@ -2,13 +2,12 @@ import DomainModels
 import DomainUseCases
 import ExportedKotlinPackages
 import KMPBridge
-import MagicDataManagers
 import MagicDataModels
 
 public class CardsManagerImpl: DomainCardsManagerProtocol, @unchecked Sendable {
-    private let kmpManager: CardsManager
+    private let kmpManager: local.CardsManager
 
-    public init(manager: CardsManager) {
+    public init(manager: local.CardsManager) {
         kmpManager = manager
     }
 

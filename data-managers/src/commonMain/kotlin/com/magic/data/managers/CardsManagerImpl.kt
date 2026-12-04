@@ -7,6 +7,7 @@ import com.magic.core.network.api.core.ApiResult
 import com.magic.data.models.exceptions.RateLimitException
 import com.magic.data.models.local.CardImpl
 import com.magic.data.models.local.CardSetImpl
+import com.magic.data.models.local.CardsManager
 import com.magic.data.models.local.Result
 import com.magic.data.models.remote.CardListResponse
 import com.magic.data.models.remote.CardSetResponse
